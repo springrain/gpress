@@ -1,0 +1,3 @@
+[submodule "gpressdatadir/template/theme/default"]
+	path = gpressdatadir/template/theme/default
+	url = https://gitee.com/gpress/gpress-FixIt.git
